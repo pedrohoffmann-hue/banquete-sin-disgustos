@@ -409,7 +409,7 @@ img,svg{display:block}
 
     <div class="steps">
       <div class="step" style="--r:-1.5deg"><b>1</b><h4>Armá tu pedido</h4><p>Elegí cuántas entradas querés y dejanos tu nombre y WhatsApp.</p></div>
-      <div class="step" style="--r:1deg"><b>2</b><h4>Tocá “Transferir”</h4><p>Te mostramos alias, CVU y monto exacto. Transferís desde tu banco o billetera.</p></div>
+      <div class="step" style="--r:1deg"><b>2</b><h4>Tocá “Transferir”</h4><p>Te mostramos alias, CBU y monto exacto. Transferís desde tu banco o billetera.</p></div>
       <div class="step" style="--r:-.8deg"><b>3</b><h4>Te confirmamos</h4><p>Nos mandás el comprobante por WhatsApp, lo chequeamos en la cuenta y listo.</p></div>
     </div>
     <p class="only">SOLO TRANSFERENCIA · SIN TARJETA · SIN LINKS DE PAGO</p>
@@ -444,10 +444,10 @@ img,svg{display:block}
   </div>
   <div class="m-body">
     <div id="payView">
-      <div class="warn" id="cfgWarn">⚠ Datos de prueba: el alias y el CVU todavía no son los reales. No transfieras todavía.</div>
+      <div class="warn" id="cfgWarn">⚠ Datos de prueba: el alias y el CBU todavía no son los reales. No transfieras todavía.</div>
       <div class="bank">
         <div class="r"><span>Alias</span><b id="bAlias"></b><button class="copy" data-copy="alias">Copiar</button></div>
-        <div class="r"><span>CVU</span><b id="bCbu"></b><button class="copy" data-copy="cbu">Copiar</button></div>
+        <div class="r"><span>CBU</span><b id="bCbu"></b><button class="copy" data-copy="cbu">Copiar</button></div>
         <div class="r"><span>Titular</span><b id="bTit"></b></div>
         <div class="r"><span>Monto</span><b id="bAmt"></b><button class="copy" data-copy="amt">Copiar</button></div>
         <div class="r hl"><span>Tu código</span><b id="bCode"></b><button class="copy" data-copy="code">Copiar</button></div>
@@ -480,11 +480,11 @@ img,svg{display:block}
    ========================================================= */
 const CONFIG = {
   precio: 70000,
-  alias: "lakitchen_ba",                 // PROVISORIO
-  cbu: "0000003100048213579264",         // CVU INVENTADO — reemplazar por el real
-  titular: "La Kitchen",
-  whatsapp: "",                          // con código país, sin + ni espacios. ej: 5491112345678
-  datosDePrueba: true,                   // poner en false cuando alias y CVU sean los reales
+  alias: "LAKITCHEN.NUBE",
+  cbu: "0170356420000031496762",
+  titular: "Sofía Jungberg",
+  whatsapp: "5491157487880",             // La Kitchen Pedidos. Con código país, sin + ni espacios
+  datosDePrueba: false,                  // true muestra el aviso de "no transfieras todavía"
   evento: "Banquete Navideño · La Nube + La Kitchen · 18/12 (noche)"
 };
 
