@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Banquete Navideño · La Nube + La Kitchen · 18 Dic (noche)</title>
-<meta name="description" content="Banquete navideño all you can eat. Coctail de bienvenida + entrada a la fiesta incluido. DJ set y cena show impro. 18 de diciembre a la noche en La Nube, Av. Int. Güiraldes 2851. Entrada $70.000.">
+<meta name="description" content="Banquete navideño all you can eat. Ponche de bienvenida, show de improvisación durante la cena y acceso a la fiesta de Suma con DJ. 18 de diciembre a la noche en La Nube, Av. Int. Güiraldes 2851. Entrada $70.000.">
 <meta name="theme-color" content="#FF1001">
 <meta property="og:title" content="Banquete Navideño · La Nube + La Kitchen">
 <meta property="og:description" content="18 Dic (noche) · All you can eat · DJ set · Cena show impro · $70.000">
@@ -100,13 +100,16 @@ img,svg{display:block}
 .platillos{font-size:clamp(3rem,10vw,6.4rem);line-height:1}
 .bubble{flex:none;width:clamp(130px,22vw,230px);transform:translateY(10%) rotate(-3deg);animation:float 4.5s ease-in-out infinite}
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -8px}}
-.menu{list-style:none;margin-top:clamp(18px,3vw,34px);font-family:var(--serif);font-weight:700;font-size:clamp(1.18rem,3.9vw,2.7rem);line-height:1.22;position:relative}
+.intro{font-family:var(--hand);-webkit-text-stroke:.8px var(--ink);font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.15;margin-top:clamp(10px,2vw,20px);transform:rotate(-1deg)}
+.mesas{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,50px);margin-top:clamp(26px,4vw,44px);align-items:start}
+.mesa h3{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1;display:flex;align-items:flex-end;justify-content:center;gap:12px;white-space:nowrap;min-height:2.2em}
+.jarrita{height:2.1em;width:auto;transform-origin:50% 100%;animation:pour 5s ease-in-out infinite;margin-bottom:-.1em}
+.menu{list-style:none;margin-top:clamp(14px,2vw,22px);font-family:var(--serif);font-weight:700;font-size:clamp(1.15rem,2.5vw,1.75rem);line-height:1.32;position:relative}
 .menu li{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease,color .2s}
 .menu li.in{opacity:1;transform:none}
 .menu li:hover{color:var(--white);text-shadow:2px 2px 0 var(--ink)}
 .menu li.gap{height:1.1em}
 .menu small{font-size:1em}
-.jarra{position:absolute;right:-70px;top:clamp(60px,12vw,130px);width:clamp(56px,11vw,130px);transform-origin:50% 100%;animation:pour 5s ease-in-out infinite;pointer-events:none}
 @keyframes pour{0%,70%,100%{transform:rotate(0)}80%{transform:rotate(-18deg)}90%{transform:rotate(-12deg)}}
 .lanube.b{margin-top:clamp(28px,5vw,56px)}
 
@@ -230,7 +233,6 @@ img,svg{display:block}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,calc(100% + 40px));z-index:130;background:var(--ink);color:#fff;font-family:var(--sans);font-weight:700;padding:12px 20px;border-radius:99px;transition:transform .35s cubic-bezier(.2,.9,.25,1.2)}
 .toast.on{transform:translate(-50%,0)}
 
-@media (max-width:1150px){.jarra{right:-10px;width:clamp(50px,8vw,90px);top:auto;bottom:-10px}}
 @media (max-width:1100px){.cart-btn{top:auto;bottom:18px;right:auto;left:18px}}
 @media (max-width:640px){
   .platillos-head{flex-direction:column;margin-left:0;gap:0}
@@ -244,7 +246,7 @@ img,svg{display:block}
   .form .two{grid-template-columns:1fr}
   .wa span{display:none}
   .cart-btn{top:auto;bottom:18px;right:auto;left:18px}
-  .jarra{display:none}
+  .mesas{grid-template-columns:1fr;gap:34px}
   .h-fecha{margin-top:.12em}
   .toprow .heart:last-of-type{display:none}
 }
@@ -315,7 +317,7 @@ img,svg{display:block}
       <p class="t-white">HAY<br>DJ SET</p>
     </div>
 
-    <p class="t-sans-green coctail">COCTAIL DE BIENVENIDA<br>+ ENTRADA A LA FIESTA INCLUÍDO</p>
+    <p class="t-sans-green coctail">PONCHE DE BIENVENIDA<br>+ ENTRADA A LA FIESTA DE SUMA INCLUÍDO</p>
 
     <div class="platillos-head">
       <svg class="bubble" viewBox="0 0 260 170" role="img" aria-label="No se suspende por lluvia">
@@ -328,24 +330,43 @@ img,svg{display:block}
       <h2 class="t-white platillos">PLATILLOS</h2>
     </div>
 
-    <div style="position:relative">
-    <img class="jarra" src="assets/jarra.png" alt="" width="145" height="250">
-    <ul class="menu" id="menu">
-      <li>Picadas de Fiambres</li>
-      <li>(Vitel, Pionono - con Opción Veggie)</li>
-      <li class="gap" aria-hidden="true"></li>
-      <li>Jamón con Melón - Ensaladas</li>
-      <li>Lechón</li>
-      <li>Deviled Eggs - Coctail de Camarones</li>
-      <li>Brioche con Paté - Lengua a la Vinagreta</li>
-      <li>Carré Mechado Frío</li>
-      <li>Puré de Manzanas - Berenjenas Rellenas</li>
-      <li>Palmeras con Queso Azul y Remolachas</li>
-      <li>Cerezas Frescas</li>
-      <li>Baba al Rum con Cerecitas con Cabito</li>
-      <li class="gap" aria-hidden="true"></li>
-      <li>Pan Dulce Baked - Alaska - Turrón</li>
-    </ul>
+    <p class="intro">Una mesa navideña para compartir, repetir y festejar.</p>
+
+    <div class="mesas" id="menu">
+      <div class="mesa">
+        <h3 class="t-white">LA MESA SALADA</h3>
+        <ul class="menu">
+          <li>Picada de Fiambres</li>
+          <li>Vitel Toné</li>
+          <li>Piononos (clásico y veggie)</li>
+          <li>Jamón con Melón</li>
+          <li>Tres Variedades de Ensaladas</li>
+          <li>Lechón</li>
+          <li>Deviled Eggs</li>
+          <li>Cóctel de Camarones</li>
+          <li>Brioche con Paté</li>
+          <li>Lengua a la Vinagreta</li>
+          <li>Carré Mechado Frío</li>
+          <li>Puré de Manzanas</li>
+          <li>Berenjenas Rellenas</li>
+          <li>Palmeritas con Queso Azul y Remolachas</li>
+          <li>Pancitos Caseros</li>
+        </ul>
+      </div>
+      <div class="mesa">
+        <h3 class="t-white">LA MESA DULCE <img class="jarrita" src="assets/jarra.png" alt="" width="145" height="250"></h3>
+        <ul class="menu">
+          <li>Cerezas Frescas</li>
+          <li>Gelatinas con Cerecitas con Cabito</li>
+          <li>Pan Dulce</li>
+          <li>Turrón</li>
+          <li>Fuentón de Sundae</li>
+          <li>Garrapiñadas</li>
+          <li>Almendras Bañadas en Chocolate</li>
+          <li>Lemon Champ</li>
+          <li>Chajá Helada</li>
+        </ul>
+      </div>
     </div>
 
     <p class="t-sans-white lanube b">LA NUBE + LA KITCHEN</p>
@@ -366,9 +387,10 @@ img,svg{display:block}
         <h3>Banquete <em>Navideño</em></h3>
         <p class="when">18-Dic (Noche) · 20 hs</p>
         <ul class="inc">
-          <li>Banquete all you can eat</li>
-          <li>Coctail de bienvenida</li>
-          <li>Entrada a la fiesta: DJ set + cena show impro</li>
+          <li>Ponche de bienvenida</li>
+          <li>Banquete navideño en modalidad all you can eat</li>
+          <li>Show de improvisación durante la cena</li>
+          <li>Acceso a la fiesta de Suma con DJ</li>
           <li class="no">Bebidas a la carta, se pagan aparte</li>
         </ul>
       </div>
