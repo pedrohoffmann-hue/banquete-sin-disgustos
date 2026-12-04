@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Banquete Navideño · La Nube + La Kitchen · 18 Dic (noche)</title>
-<meta name="description" content="Banquete navideño all you can eat. Ponche de bienvenida, show de improvisación durante la cena y acceso a la fiesta de Suma con DJ. 18 de diciembre a la noche en La Nube, Av. Int. Güiraldes 2851. Entrada $76.000.">
+<meta name="description" content="Banquete navideño all you can eat. Ponche de bienvenida, show de improvisación durante la cena y acceso a la fiesta de Suma con DJ. 18 de diciembre a la noche en La Nube, Av. Int. Güiraldes 2851. Entrada $70.000 por transferencia o $76.000 con Mercado Pago.">
 <meta name="theme-color" content="#FF1001">
 <meta property="og:title" content="Banquete Navideño · La Nube + La Kitchen">
-<meta property="og:description" content="18 Dic (noche) · All you can eat · DJ set · Cena show impro · $76.000">
+<meta property="og:description" content="18 Dic (noche) · All you can eat · DJ set · Cena show impro · Entrada desde $70.000">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pedrohoffmann-hue.github.io/banquete-sin-disgustos/">
 <meta property="og:site_name" content="La Nube + La Kitchen">
 <meta property="og:locale" content="es_AR">
-<meta property="og:image" content="https://pedrohoffmann-hue.github.io/banquete-sin-disgustos/assets/og.jpg?v=77">
-<meta property="og:image:secure_url" content="https://pedrohoffmann-hue.github.io/banquete-sin-disgustos/assets/og.jpg?v=77">
+<meta property="og:image" content="https://pedrohoffmann-hue.github.io/banquete-sin-disgustos/assets/og.jpg?v=70">
+<meta property="og:image:secure_url" content="https://pedrohoffmann-hue.github.io/banquete-sin-disgustos/assets/og.jpg?v=70">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Flyer del Banquete Navideño de La Nube + La Kitchen, 18 de diciembre a la noche, entradas $76.000">
+<meta property="og:image:alt" content="Flyer del Banquete Navideño de La Nube + La Kitchen, 18 de diciembre a la noche, entradas desde $70.000">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://pedrohoffmann-hue.github.io/banquete-sin-disgustos/assets/og.jpg?v=77">
+<meta name="twitter:image" content="https://pedrohoffmann-hue.github.io/banquete-sin-disgustos/assets/og.jpg?v=70">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,700&family=Arimo:wght@400;700&family=Cedarville+Cursive&display=swap" rel="stylesheet">
@@ -158,6 +158,12 @@ img,svg{display:block}
 .stepper output{font-family:var(--serif);font-weight:700;font-size:1.5rem;min-width:40px;text-align:center}
 .subt{font-family:var(--sans);font-size:.9rem;display:flex;justify-content:space-between}
 .subt b{font-family:var(--serif);font-size:1.3rem}
+.subt.mp{margin-top:-10px;opacity:.75}
+.subt.mp b{font-size:1.05rem}
+.price-mp{font-family:var(--serif);font-weight:700;font-size:1.35rem;line-height:1;margin-top:-6px}
+.price-mp span{font-family:var(--sans);font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+.tot.mp{margin-top:-6px;opacity:.75}
+.tot.mp b{font-size:1.35rem}
 .tk-r .btn{width:100%;padding:14px 18px;font-size:1rem}
 .punch{position:absolute;width:30px;height:30px;border-radius:50%;background:var(--red);border:3px solid var(--ink);left:calc(56.5% - 15px)}
 .punch.t{top:-16px;clip-path:inset(50% 0 0 0)}
@@ -332,7 +338,7 @@ img,svg{display:block}
 
     <p class="t-sans-white lanube">LA NUBE + LA KITCHEN</p>
     <p class="t-sans-green addr"><a href="https://www.google.com/maps/search/?api=1&query=Av.%20Intendente%20G%C3%BCiraldes%202851%2C%20Buenos%20Aires" target="_blank" rel="noopener">Av. Int. Güiraldes 2851</a></p>
-    <a class="btn hero-cta" href="#entradas">Sacar entrada · $76.000</a>
+    <a class="btn hero-cta" href="#entradas">Entradas desde $70.000</a>
   </div>
 
   <div class="garland pinky" data-garland data-flip></div>
@@ -427,13 +433,15 @@ img,svg{display:block}
         </ul>
       </div>
       <div class="tk-r">
-        <p class="price">$76.000<small>por persona</small></p>
+        <p class="price">$70.000<small>por persona · transferencia</small></p>
+        <p class="price-mp">$76.000 <span>con Mercado Pago</span></p>
         <div class="stepper" aria-label="Cantidad de entradas">
           <button type="button" id="qMinus" aria-label="Restar">−</button>
           <output id="qOut">2</output>
           <button type="button" id="qPlus" aria-label="Sumar">+</button>
         </div>
-        <p class="subt"><span>Subtotal</span><b id="qSub">$152.000</b></p>
+        <p class="subt"><span>Transferencia</span><b id="qSub">$140.000</b></p>
+        <p class="subt mp"><span>Mercado Pago</span><b id="qSubMP">$152.000</b></p>
         <button class="btn white" id="addBtn">Agregar al carrito</button>
         <button class="btn" id="buyNow">Comprar ahora</button>
       </div>
@@ -462,10 +470,11 @@ img,svg{display:block}
   <div class="d-head"><h3 class="t-white">TU PEDIDO</h3><button class="x-btn" data-close aria-label="Cerrar">✕</button></div>
   <div class="d-body" id="dBody"></div>
   <div class="d-foot">
-    <div class="tot"><span>Total</span><b id="dTotal">$0</b></div>
+    <div class="tot"><span>Total por transferencia</span><b id="dTotal">$0</b></div>
+    <div class="tot mp" id="dTotMPRow"><span>Total con Mercado Pago</span><b id="dTotalMP">$0</b></div>
     <div class="pay-btns">
-      <button class="btn mp" id="goMP" disabled>Pagar con Mercado Pago</button>
       <button class="btn" id="goTransfer" disabled>Transferir</button>
+      <button class="btn mp" id="goMP" disabled>Pagar con Mercado Pago</button>
     </div>
     <p id="drawerNote">Confirmamos cada entrada manualmente por WhatsApp.</p>
   </div>
@@ -527,7 +536,8 @@ img,svg{display:block}
    CONFIG — EDITAR ACÁ
    ========================================================= */
 const CONFIG = {
-  precio: 76000,
+  precio: 76000,                         // con Mercado Pago (lo que cobran los links)
+  precioTransferencia: 70000,            // por transferencia
   alias: "LAKITCHEN.NUBE",
   cbu: "0170356420000031496762",
   titular: "Sofía Jungberg",
@@ -649,16 +659,21 @@ const store = {
   set(v) { localStorage.setItem("lk_navidad", JSON.stringify(v)); }
 };
 let cart = store.get(), pick = 2;
-const total = () => cart.qty * CONFIG.precio;
+let payMethod = "transfer";
+const unit = (m = payMethod) => m === "mp" ? CONFIG.precio : CONFIG.precioTransferencia;
+const total = (m = payMethod) => cart.qty * unit(m);
 
-function renderPick() { $("#qOut").textContent = pick; $("#qSub").textContent = money(pick * CONFIG.precio); }
+function renderPick() { $("#qOut").textContent = pick; $("#qSub").textContent = money(pick * CONFIG.precioTransferencia); $("#qSubMP").textContent = money(pick * CONFIG.precio); }
 $("#qMinus").onclick = () => { pick = Math.max(1, pick - 1); renderPick(); };
 $("#qPlus").onclick = () => { pick = Math.min(20, pick + 1); renderPick(); };
 renderPick();
 
 function renderCart() {
   $("#cartCount").textContent = cart.qty;
-  $("#dTotal").textContent = money(total());
+  $("#dTotal").textContent = money(total("transfer"));
+  $("#dTotalMP").textContent = money(total("mp"));
+  $("#goTransfer").textContent = cart.qty ? `Transferir · ${money(total("transfer"))}` : "Transferir";
+  $("#goMP").textContent = cart.qty ? `Mercado Pago · ${money(total("mp"))}` : "Pagar con Mercado Pago";
   $("#goTransfer").disabled = cart.qty < 1;
   $("#goMP").disabled = cart.qty < 1;
   const body = $("#dBody");
@@ -670,7 +685,7 @@ function renderCart() {
     body.innerHTML = `
       <div class="line">
         <div class="th"><svg viewBox="-4 -4 112 104"><use href="#heart"/></svg></div>
-        <div class="nfo"><b>Entrada Banquete Navideño</b>18-Dic (noche) · ${money(CONFIG.precio)} c/u</div>
+        <div class="nfo"><b>Entrada Banquete Navideño</b>18-Dic (noche) · ${money(CONFIG.precioTransferencia)} c/u (${money(CONFIG.precio)} con Mercado Pago)</div>
         <div class="stepper"><button type="button" data-d="-1" aria-label="Restar">−</button><output id="cQty"></output><button type="button" data-d="1" aria-label="Sumar">+</button></div>
       </div>
       <form class="form" id="form" novalidate>
@@ -726,12 +741,12 @@ $("#telBtn").addEventListener("click", e => {
 $("#balde").addEventListener("click", e => burst(e.clientX, e.clientY, 8));
 
 /* payment options shown depend on CONFIG */
-let payMethod = "transfer";
 const hasMP = !!CONFIG.mercadoPago;
 $("#goMP").style.display = hasMP ? "" : "none";
+$("#dTotMPRow").style.display = hasMP ? "" : "none";
 if (hasMP) {
-  $("#payNote").textContent = "PAGÁ CON MERCADO PAGO O POR TRANSFERENCIA";
-  $("#stepPay").textContent = "Mercado Pago (tarjeta, débito o dinero en cuenta) o transferencia al alias o CBU.";
+  $("#payNote").textContent = `TRANSFERENCIA ${money(CONFIG.precioTransferencia)} · MERCADO PAGO ${money(CONFIG.precio)}`;
+  $("#stepPay").textContent = `Transferencia al alias o CBU (${money(CONFIG.precioTransferencia)} por entrada) o Mercado Pago con tarjeta, débito o dinero en cuenta (${money(CONFIG.precio)}).`;
 }
 
 function checkForm() {
