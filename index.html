@@ -517,8 +517,8 @@ const CONFIG = {
   titular: "Sofía Jungberg",
   whatsapp: "5491157487880",             // La Kitchen Pedidos. Con código país, sin + ni espacios
   datosDePrueba: false,                  // true muestra el aviso de "no transfieras todavía"
-  mercadoPago: "",                       // link de pago de Mercado Pago. Vacío = el botón no aparece
-  mercadoPagoPorEntrada: true,           // true: el link cobra 1 entrada ($76.000). false: el link deja poner el monto
+  mercadoPago: "https://mpago.la/1jdj4a9", // link de pago de 1 entrada ($76.000). Vacío = el botón no aparece
+  mercadoPagoPorCantidad: {},            // opcional: links por cantidad, ej { 2: "https://mpago.la/...", 3: "..." }
   evento: "Banquete Navideño · La Nube + La Kitchen · 18/12 (noche)"
 };
 
@@ -738,10 +738,12 @@ $("#goMP").onclick = () => {
   $("#mpQty").textContent = cart.qty;
   $("#mpAmt").textContent = money(total());
   $("#mpCode").textContent = cart.code;
-  $("#mpQtyHint").innerHTML = CONFIG.mercadoPagoPorEntrada && cart.qty > 1
-    ? `En Mercado Pago elegí <b>cantidad: ${cart.qty}</b> para pagar las ${cart.qty} entradas (${money(total())}).`
-    : `Pagá el <b>total exacto</b>: ${money(total())}.`;
-  $("#mpOpen").href = CONFIG.mercadoPago;
+  const exact = cart.qty === 1 ? CONFIG.mercadoPago : (CONFIG.mercadoPagoPorCantidad || {})[cart.qty];
+  $("#mpQtyHint").innerHTML = exact
+    ? `Pagá el <b>total exacto</b>: ${money(total())}.`
+    : `El link cobra <b>1 entrada (${money(CONFIG.precio)})</b>. Pagalo <b>${cart.qty} veces</b>, una por entrada, y mandanos los ${cart.qty} comprobantes.`;
+  $("#mpOpen").href = exact || CONFIG.mercadoPago;
+  $("#mpOpen").textContent = exact ? "Abrir Mercado Pago" : `Abrir Mercado Pago (×${cart.qty})`;
   openModal("mp");
 };
 $("#mpPaid").onclick = e => showDone(e);
@@ -778,7 +780,7 @@ function orderMessage() {
     cart.email ? `Email: ${cart.email}` : null,
     `Entradas: ${cart.qty}${cart.veggie ? ` (${cart.veggie} veggie)` : ""}`,
     `${payMethod === "mp" ? "Total pagado (Mercado Pago)" : "Total transferido"}: ${money(total())}`, ``,
-    `Te adjunto el comprobante.`
+    cart.qty > 1 && payMethod === "mp" && !(CONFIG.mercadoPagoPorCantidad || {})[cart.qty] ? `Te adjunto los ${cart.qty} comprobantes.` : `Te adjunto el comprobante.`
   ].filter(l => l !== null).join("\n");
 }
 
