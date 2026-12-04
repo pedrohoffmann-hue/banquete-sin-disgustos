@@ -125,6 +125,24 @@ img,svg{display:block}
 @keyframes pour{0%,70%,100%{transform:rotate(0)}80%{transform:rotate(-18deg)}90%{transform:rotate(-12deg)}}
 .lanube.b{margin-top:clamp(28px,5vw,56px)}
 
+/* ---------- FLYER 3 (balde + 0800) ---------- */
+.brindis{padding:clamp(30px,6vw,70px) 0 clamp(10px,3vw,30px)}
+.brindis .poster{display:grid;grid-template-columns:1fr 1.35fr auto;align-items:center;gap:clamp(8px,3vw,40px)}
+.tel{display:block;text-decoration:none;justify-self:end;transform:rotate(-6deg);animation:ring 5s ease-in-out infinite;transform-origin:50% 60%}
+.tel img{width:clamp(120px,24vw,300px);height:auto}
+.tel .cap{display:block;font-family:var(--hand);-webkit-text-stroke:.6px var(--ink);font-size:clamp(1.15rem,2.6vw,1.9rem);line-height:1.1;margin-top:8px;color:var(--ink)}
+.tel:hover{animation-play-state:paused}
+@keyframes ring{0%,72%,100%{transform:rotate(-6deg)}75%{transform:rotate(-12deg)}78%{transform:rotate(0)}81%{transform:rotate(-12deg)}84%{transform:rotate(0)}87%{transform:rotate(-6deg)}}
+.balde{cursor:pointer}
+.balde img{width:100%;max-width:440px;height:auto;margin:0 auto;transform-origin:50% 90%;animation:sway 6s ease-in-out infinite}
+.balde .cap{font-family:var(--hand);-webkit-text-stroke:.6px var(--ink);font-size:clamp(1.3rem,3vw,2.2rem);line-height:1.1;margin-top:6px;transform:rotate(-2deg)}
+@keyframes sway{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+.vert{font-family:var(--serif);font-weight:700;color:var(--white);text-shadow:2px 2px 0 var(--ink);font-size:clamp(1.5rem,4.4vw,3.2rem);line-height:1.08;display:flex;flex-direction:column;align-items:center;padding-right:clamp(0px,2vw,20px)}
+.vert .yh{display:flex;align-items:center;gap:.35em}
+.vert .yh i{font-style:normal;color:#FFE94A;font-size:.55em;text-shadow:none;animation:blink 1.4s steps(1,end) infinite}
+.vert .yh:nth-of-type(odd) i{animation-delay:-.7s}
+@keyframes blink{50%{opacity:.25}}
+
 /* ---------- ENTRADAS ---------- */
 .tix{padding:clamp(40px,7vw,80px) 0 20px}
 .tix h2{font-size:clamp(3rem,10vw,6.4rem);line-height:1}
@@ -213,6 +231,9 @@ img,svg{display:block}
 .pay-btns{display:grid;gap:10px}
 .pay-btns .btn{font-size:1rem}
 .btn.mp{background:#009EE3;color:#fff}
+.mp-links{display:grid;gap:10px}
+.mp-links .btn{width:100%;font-size:.95rem;padding:14px 16px}
+.mp-links .btn.ok{background:var(--green)}
 .d-foot p{font-family:var(--sans);font-size:.78rem;text-align:center;margin-top:10px}
 
 .modal{position:fixed;left:50%;top:50%;z-index:100;width:min(500px,100% - 24px);max-height:calc(100% - 24px);overflow:auto;background:var(--white);border:3px solid var(--ink);box-shadow:10px 10px 0 var(--ink);text-align:left;
@@ -220,7 +241,7 @@ img,svg{display:block}
 .modal.on{transform:translate(-50%,-50%);opacity:1;visibility:visible;pointer-events:auto}
 .m-top{background:var(--red);padding:22px 24px;border-bottom:3px solid var(--ink);position:relative}
 .m-top .x-btn{position:absolute;right:16px;top:16px}
-.m-top h3{font-size:2.2rem;line-height:1}
+.m-top h3{font-size:clamp(1.7rem,7.5vw,2.2rem);line-height:1;padding-right:52px}
 .m-top .amt{font-family:var(--serif);font-weight:700;font-size:2.8rem;color:var(--white);text-shadow:3px 3px 0 var(--ink);margin-top:8px;line-height:1}
 .m-top .amt small{display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;text-shadow:none;color:var(--ink);margin-bottom:4px}
 .m-body{padding:20px 24px 24px;font-family:var(--sans)}
@@ -264,6 +285,14 @@ img,svg{display:block}
   .mesas{grid-template-columns:1fr;gap:34px}
   .h-fecha{margin-top:.12em}
   .toprow .heart:last-of-type{display:none}
+  /* small serif titles: thinner outline so they read on a phone */
+  .toprow .t-white{font-size:1.75rem;-webkit-text-stroke:0;text-shadow:2px 2px 0 var(--ink);letter-spacing:.02em}
+  .toprow .show{font-size:2.1rem}
+  .mesa h3{-webkit-text-stroke:0;text-shadow:2px 2px 0 var(--ink)}
+  .coctail{display:inline-block;background:var(--white);color:var(--green);text-shadow:none;border:2.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:14px;padding:10px 14px;font-size:1.15rem;line-height:1.25;transform:rotate(-1.5deg);margin-top:26px}
+  .brindis .poster{grid-template-columns:1fr 1.25fr auto;gap:6px}
+  .tel img{width:118px}
+  .tel .cap{font-size:1.35rem;-webkit-text-stroke:.8px var(--ink)}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
@@ -389,6 +418,25 @@ img,svg{display:block}
   <div class="garland" data-garland data-flip></div>
 </section>
 
+<!-- ================= FLYER 3 · BALDE + 0800 ================= -->
+<section class="brindis" aria-label="Bebidas y consultas">
+  <div class="poster">
+    <a class="tel" id="telBtn" href="#" target="_blank" rel="noopener" aria-label="0800 Navidad: escribinos por WhatsApp">
+      <img src="assets/telefono.png" alt="0 800 NAVIDAD" width="321" height="254">
+      <span class="cap">¿dudas? tocá acá</span>
+    </a>
+    <div class="balde" id="balde">
+      <img src="assets/balde.png" alt="Dibujo de una botella en una frapera" width="494" height="712">
+      <p class="cap">bebidas a la carta</p>
+    </div>
+    <p class="vert" aria-label="All you can eat">
+      <span aria-hidden="true">A</span><span aria-hidden="true">L</span><span class="yh" aria-hidden="true"><i>♥</i>L<i>♥</i></span>
+      <span aria-hidden="true">YOU</span><span class="yh" aria-hidden="true"><i>♥</i>C<i>♥</i></span><span aria-hidden="true">A</span>
+      <span aria-hidden="true">N</span><span aria-hidden="true">EAT</span>
+    </p>
+  </div>
+</section>
+
 <!-- ================= ENTRADAS ================= -->
 <section class="tix" id="entradas">
   <div class="poster">
@@ -425,7 +473,7 @@ img,svg{display:block}
     <div class="steps">
       <div class="step" style="--r:-1.5deg"><b>1</b><h4>Armá tu pedido</h4><p>Elegí cuántas entradas querés y dejanos tu nombre y WhatsApp.</p></div>
       <div class="step" style="--r:1deg"><b>2</b><h4>Elegí cómo pagar</h4><p id="stepPay">Transferencia al alias o CBU, por el monto exacto.</p></div>
-      <div class="step" style="--r:-.8deg"><b>3</b><h4>Te confirmamos</h4><p>Nos mandás el comprobante por WhatsApp, lo chequeamos en la cuenta y listo.</p></div>
+      <div class="step" style="--r:-.8deg"><b>3</b><h4>Te confirmamos</h4><p>No hace falta comprobante: vemos el pago en la cuenta y te confirmamos por WhatsApp.</p></div>
     </div>
     <p class="only" id="payNote">PAGO POR TRANSFERENCIA</p>
 
@@ -434,7 +482,7 @@ img,svg{display:block}
       <a class="btn white" target="_blank" rel="noopener" href="https://www.instagram.com/lakitchen.ba/">@lakitchen.ba</a>
       <a class="btn white" target="_blank" rel="noopener" href="https://www.instagram.com/lanubebuenosaires/">@lanubebuenosaires</a>
     </div>
-    <p class="foot">No se suspende por lluvia · Bebidas a la carta · Confirmación manual de cada entrada</p>
+    <p class="foot">No se suspende por lluvia · Bebidas a la carta · Sin comprobantes: chequeamos cada pago y te confirmamos</p>
   </div>
   <div class="garland pinky" data-garland></div>
 </section>
@@ -473,7 +521,7 @@ img,svg{display:block}
       <ol class="m-steps">
         <li>Transferí el <b>monto exacto</b> desde tu banco o billetera.</li>
         <li>Si podés, poné <b>tu código</b> en el concepto.</li>
-        <li>Tocá <b>“Ya transferí”</b> y mandanos el comprobante por WhatsApp.</li>
+        <li>Tocá <b>“Ya transferí”</b>. No hace falta mandar comprobante.</li>
       </ol>
       <button class="btn" id="paid" style="width:100%">Ya transferí</button>
     </div>
@@ -484,11 +532,10 @@ img,svg{display:block}
         <div class="r hl"><span>Tu código</span><b id="mpCode"></b><button class="copy" data-copy="code">Copiar</button></div>
       </div>
       <ol class="m-steps">
-        <li>Tocá <b>“Abrir Mercado Pago”</b> y pagá con tarjeta, débito o dinero en cuenta.</li>
-        <li id="mpQtyHint">Pagá el <b>total exacto</b> de tu pedido.</li>
-        <li>Volvé acá, tocá <b>“Ya pagué”</b> y mandanos el comprobante por WhatsApp.</li>
+        <li id="mpQtyHint">Pagá el <b>total exacto</b> con tarjeta, débito o dinero en cuenta.</li>
+        <li>Volvé acá y tocá <b>“Ya pagué”</b>. No hace falta mandar comprobante.</li>
       </ol>
-      <a class="btn mp" id="mpOpen" href="#" target="_blank" rel="noopener" style="width:100%">Abrir Mercado Pago</a>
+      <div class="mp-links" id="mpLinks"></div>
       <button class="btn white" id="mpPaid" style="width:100%;margin-top:12px">Ya pagué</button>
     </div>
     <div class="done" id="doneView">
@@ -497,7 +544,7 @@ img,svg{display:block}
       <p id="doneText"></p>
       <div class="code-pill" id="doneCode"></div>
       <div class="msg" id="msgBox"></div>
-      <a class="btn" id="waSend" href="#" target="_blank" rel="noopener" style="width:100%">Mandar comprobante por WhatsApp</a>
+      <a class="btn" id="waSend" href="#" target="_blank" rel="noopener" style="width:100%">Mandar pedido por WhatsApp</a>
       <button class="btn white" id="copyMsg" style="display:none">Copiar mensaje</button>
       <button class="btn white" id="finish">Cerrar</button>
     </div>
@@ -518,7 +565,10 @@ const CONFIG = {
   whatsapp: "5491157487880",             // La Kitchen Pedidos. Con código país, sin + ni espacios
   datosDePrueba: false,                  // true muestra el aviso de "no transfieras todavía"
   mercadoPago: "https://mpago.la/1jdj4a9", // link de pago de 1 entrada ($76.000). Vacío = el botón no aparece
-  mercadoPagoPorCantidad: {},            // opcional: links por cantidad, ej { 2: "https://mpago.la/...", 3: "..." }
+  mercadoPagoPorCantidad: {               // links por cantidad. Si alguien compra más, se arma con varios pagos
+    2: "https://mpago.la/31wMHR9"         // 2 entradas ($152.000)
+  },
+  planilla: "",                          // URL de la app de Google Apps Script (ver planilla-pedidos.gs). Vacío = no anota en planilla
   evento: "Banquete Navideño · La Nube + La Kitchen · 18/12 (noche)"
 };
 
@@ -707,6 +757,12 @@ $("#waBtn").addEventListener("click", e => {
   e.preventDefault(); toast("Falta cargar el número de WhatsApp");
 });
 
+$("#telBtn").addEventListener("click", e => {
+  if (CONFIG.whatsapp) { e.currentTarget.href = waLink(`Hola! Tengo una consulta sobre el ${CONFIG.evento}.`); return; }
+  e.preventDefault();
+});
+$("#balde").addEventListener("click", e => burst(e.clientX, e.clientY, 8));
+
 /* payment options shown depend on CONFIG */
 let payMethod = "transfer";
 const hasMP = !!CONFIG.mercadoPago;
@@ -738,15 +794,29 @@ $("#goMP").onclick = () => {
   $("#mpQty").textContent = cart.qty;
   $("#mpAmt").textContent = money(total());
   $("#mpCode").textContent = cart.code;
-  const exact = cart.qty === 1 ? CONFIG.mercadoPago : (CONFIG.mercadoPagoPorCantidad || {})[cart.qty];
-  $("#mpQtyHint").innerHTML = exact
-    ? `Pagá el <b>total exacto</b>: ${money(total())}.`
-    : `El link cobra <b>1 entrada (${money(CONFIG.precio)})</b>. Pagalo <b>${cart.qty} veces</b>, una por entrada, y mandanos los ${cart.qty} comprobantes.`;
-  $("#mpOpen").href = exact || CONFIG.mercadoPago;
-  $("#mpOpen").textContent = exact ? "Abrir Mercado Pago" : `Abrir Mercado Pago (×${cart.qty})`;
+  const plan = mpPlan(cart.qty);
+  $("#mpQtyHint").innerHTML = plan.length === 1
+    ? `Tocá <b>“Abrir Mercado Pago”</b> y pagá el <b>total exacto</b> (${money(total())}) con tarjeta, débito o dinero en cuenta.`
+    : `Tu pedido se paga en <b>${plan.length} pagos</b>. Tocá cada botón y completá el pago, uno por uno.`;
+  $("#mpLinks").innerHTML = plan.map((n, i) => `<a class="btn mp" href="${mpLinks()[n]}" target="_blank" rel="noopener">${
+    plan.length === 1 ? "Abrir Mercado Pago" : `Pago ${i + 1} · ${n} ${n === 1 ? "entrada" : "entradas"} · ${money(n * CONFIG.precio)}`}</a>`).join("");
+  $$("#mpLinks a").forEach(a => a.addEventListener("click", () => { if (plan.length > 1) setTimeout(() => { a.classList.add("ok"); a.textContent = "✓ " + a.textContent.replace(/^✓ /, ""); }, 400); }));
   openModal("mp");
 };
 $("#mpPaid").onclick = e => showDone(e);
+
+// links available by quantity: { 1: link, 2: link, ... }
+function mpLinks() {
+  const l = { 1: CONFIG.mercadoPago };
+  Object.entries(CONFIG.mercadoPagoPorCantidad || {}).forEach(([k, v]) => { if (v) l[+k] = v; });
+  return l;
+}
+// fewest payments that add up to q, using the biggest links first (5 → 2 + 2 + 1)
+function mpPlan(q) {
+  const sizes = Object.keys(mpLinks()).map(Number).sort((a, b) => b - a), plan = [];
+  for (const n of sizes) while (q >= n) { plan.push(n); q -= n; }
+  return plan;
+}
 
 $("#goTransfer").onclick = () => {
   if (!checkForm()) return;
@@ -779,9 +849,20 @@ function orderMessage() {
     `WhatsApp: ${cart.tel || ""}`,
     cart.email ? `Email: ${cart.email}` : null,
     `Entradas: ${cart.qty}${cart.veggie ? ` (${cart.veggie} veggie)` : ""}`,
-    `${payMethod === "mp" ? "Total pagado (Mercado Pago)" : "Total transferido"}: ${money(total())}`, ``,
-    cart.qty > 1 && payMethod === "mp" && !(CONFIG.mercadoPagoPorCantidad || {})[cart.qty] ? `Te adjunto los ${cart.qty} comprobantes.` : `Te adjunto el comprobante.`
+    `${payMethod === "mp" ? "Total pagado (Mercado Pago)" : "Total transferido"}: ${money(total())}`
   ].filter(l => l !== null).join("\n");
+}
+
+// sends the order to the Google Sheet (if configured). The sheet keeps one row per code, so tapping twice doesn't duplicate
+function sendToSheet() {
+  if (!CONFIG.planilla) return;
+  const data = {
+    codigo: cart.code, nombre: cart.nombre || "", whatsapp: cart.tel || "", email: cart.email || "",
+    entradas: cart.qty, veggie: cart.veggie || 0, total: total(),
+    medio: payMethod === "mp" ? `Mercado Pago${mpPlan(cart.qty).length > 1 ? ` (${mpPlan(cart.qty).length} pagos)` : ""}` : "Transferencia"
+  };
+  fetch(CONFIG.planilla, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(data) })
+    .catch(() => {});
 }
 
 $("#paid").onclick = e => showDone(e);
@@ -790,13 +871,17 @@ function showDone(e) {
   $("#payView").style.display = "none"; $("#mpView").style.display = "none"; $("#doneView").classList.add("on");
   $("#doneCode").textContent = cart.code;
   burst(e.clientX, e.clientY, 14);
-  const what = payMethod === "mp" ? "el pago" : "la transferencia acreditada";
+  sendToSheet();
+  const what = payMethod === "mp" ? "el pago" : "la transferencia";
   if (CONFIG.whatsapp) {
-    $("#doneText").textContent = `Tocá el botón para mandarnos el pedido por WhatsApp y adjuntá el comprobante. Apenas veamos ${what} te confirmamos.`;
+    $("#doneText").textContent = CONFIG.planilla
+      ? `¡Listo, ya tenemos tu pedido! No hace falta comprobante: apenas veamos ${what} en la cuenta te confirmamos por WhatsApp. Si querés, avisanos también por ahí.`
+      : `Tocá el botón para mandarnos tu pedido por WhatsApp. No hace falta comprobante: apenas veamos ${what} en la cuenta te confirmamos.`;
+    $("#waSend").textContent = CONFIG.planilla ? "Avisar por WhatsApp" : "Mandar pedido por WhatsApp";
     $("#waSend").href = waLink(msg); $("#waSend").style.display = "";
     $("#msgBox").classList.remove("on"); $("#copyMsg").style.display = "none";
   } else {
-    $("#doneText").textContent = `Mandanos este mensaje con el comprobante por Instagram (@lakitchen.ba). Apenas veamos ${what} te confirmamos.`;
+    $("#doneText").textContent = `Mandanos este mensaje por Instagram (@lakitchen.ba). No hace falta comprobante: apenas veamos ${what} te confirmamos.`;
     $("#waSend").style.display = "none";
     $("#msgBox").textContent = msg; $("#msgBox").classList.add("on"); $("#copyMsg").style.display = "";
   }
